@@ -10,6 +10,7 @@ import Saved from './pages/Saved.jsx'
 import Settings from './pages/Settings.jsx'
 
 export default function App() {
+  // Define your routes here
   return (
     <Routes>
       <Route path="/login" element={<Login />} />
