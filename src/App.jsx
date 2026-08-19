@@ -1,4 +1,4 @@
-import React from 'react'
+﻿import React from 'react'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import Login from './pages/Login.jsx'
 import Register from './pages/Register.jsx'
@@ -10,18 +10,18 @@ import Saved from './pages/Saved.jsx'
 import Settings from './pages/Settings.jsx'
 
 export default function App() {
-  // Define your routes here
   return (
     <Routes>
-      <Route path="/login" element={<Login />} />
-      <Route path="/register" element={<Register />} />
-      <Route path="/verify-otp" element={<VerifyOtp />} />
-      <Route path="/dashboard" element={<Dashboard />} />
-      <Route path="/code-explainer" element={<CodeExplainer />} />
-      <Route path="/history" element={<History />} />
-      <Route path="/saved" element={<Saved />} />
-       <Route path="/settings" element={<Settings />} />
-      <Route path="*" element={<Navigate to="/login" replace />} />
+      <Route path=/login element={<Login />} />
+      <Route path=/register element={<Register />} />
+      <Route path=/verify-otp element={<VerifyOtp />} />
+      <Route path=/dashboard element={<Dashboard />} />
+      <Route path=/code-explainer element={<CodeExplainer />} />
+      <Route path=/explainer element={<CodeExplainer />} />
+      <Route path=/history element={<History />} />
+      <Route path=/saved element={<Saved />} />
+      <Route path=/settings element={<Settings />} />
+      <Route path=* element={<Navigate to=/code-explainer replace />} />
     </Routes>
   )
 }
